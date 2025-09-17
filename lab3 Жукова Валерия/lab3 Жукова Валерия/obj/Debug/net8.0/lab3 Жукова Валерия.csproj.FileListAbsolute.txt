@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\bin\Debug\net8.0\lab3 Жукова Валерия.exe
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\bin\Debug\net8.0\lab3 Жукова Валерия.deps.json
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\bin\Debug\net8.0\lab3 Жукова Валерия.runtimeconfig.json
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\bin\Debug\net8.0\lab3 Жукова Валерия.dll
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\bin\Debug\net8.0\lab3 Жукова Валерия.pdb
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\obj\Debug\net8.0\lab3 Жукова Валерия.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\obj\Debug\net8.0\lab3 Жукова Валерия.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\obj\Debug\net8.0\lab3 Жукова Валерия.AssemblyInfo.cs
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\obj\Debug\net8.0\lab3 Жукова Валерия.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\obj\Debug\net8.0\lab3 Жукова Валерия.dll
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\obj\Debug\net8.0\refint\lab3 Жукова Валерия.dll
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\obj\Debug\net8.0\lab3 Жукова Валерия.pdb
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\obj\Debug\net8.0\lab3 Жукова Валерия.genruntimeconfig.cache
+C:\Users\User\source\repos\lab3 Жукова Валерия\lab3 Жукова Валерия\obj\Debug\net8.0\ref\lab3 Жукова Валерия.dll
